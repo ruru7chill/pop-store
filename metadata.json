@@ -1,0 +1,6 @@
+{
+  "name": "Chingu Pastel K-Pop Store",
+  "description": "A refined, soft-blue pastel styled K-Pop store featuring real-time stock alerts, automatic restock alarms, transparent pre-order tracking, localized digital payments simulation, and direct AI-powered user support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
